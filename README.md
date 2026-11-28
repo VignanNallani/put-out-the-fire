@@ -2,6 +2,8 @@
 
 An Agent Skill for Flagsmith (Toggle Wars 2026, Track 4). It traces a broken feature to its feature flag, asks before changing anything, disables the flag, verifies the result and leaves a follow-up trail.
 
+**Demo video:** https://youtu.be/zrxxKdrCp6Q
+
 ## What it does
 1. Confirms the project and environment, then reproduces the failure.
 2. Traces the failing code to the flag it reads.
